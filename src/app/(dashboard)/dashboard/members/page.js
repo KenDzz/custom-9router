@@ -268,7 +268,7 @@ export default function MembersPage() {
         <div className="flex flex-col gap-3 border-b border-border-subtle p-4 sm:flex-row sm:items-center sm:justify-between">
           <div>
             <h2 className="font-semibold text-text-main">Workspace members</h2>
-            <p className="text-xs text-text-muted">Daily limits reset at midnight on the 9Router server.</p>
+            <p className="text-xs text-text-muted">Daily limits reset at midnight on the AI-Center | Madison Technologies server.</p>
           </div>
           <Input
             value={query}

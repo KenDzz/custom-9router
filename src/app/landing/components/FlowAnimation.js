@@ -53,8 +53,8 @@ export default function FlowAnimation() {
         <span className="material-symbols-outlined text-4xl text-[#f97815]">
           hub
         </span>
-        <span className="text-xs font-bold text-white tracking-widest uppercase">
-          9Router
+        <span className="px-3 text-center text-[10px] font-bold leading-snug text-white">
+          AI-Center | Madison Technologies
         </span>
         <div className="absolute inset-0 rounded-full border border-[#f97815]/30 animate-ping opacity-20"></div>
       </div>

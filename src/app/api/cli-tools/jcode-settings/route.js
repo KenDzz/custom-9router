@@ -174,7 +174,7 @@ export async function POST(request) {
 
     return NextResponse.json({
       success: true,
-      message: "jcode configured successfully. Use: jcode --provider-profile 9router",
+      message: "AI-Center | Madison Technologies configured successfully. Use: jcode --provider-profile 9router",
       configPath: getConfigPath(),
     });
   } catch (error) {
@@ -204,7 +204,7 @@ export async function DELETE() {
 
     return NextResponse.json({
       success: true,
-      message: "9router configuration removed from jcode",
+      message: "AI-Center | Madison Technologies configuration removed from jcode",
     });
   } catch (error) {
     console.error("Error removing jcode configuration:", error);

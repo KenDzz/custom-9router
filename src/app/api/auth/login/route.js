@@ -11,7 +11,7 @@ import { getWorkspacesForUser } from "@/lib/db/repos/workspacesRepo.js";
 import { DEFAULT_WORKSPACE_ID } from "@/lib/workspaces/constants.js";
 import { usesInitialPassword } from "@/lib/auth/passwordPolicy.js";
 
-const RESET_HINT = "Forgot password? Reset to default via 9Router CLI → Settings → Reset Password to Default.";
+const RESET_HINT = "Forgot password? Reset to default via AI-Center | Madison Technologies CLI → Settings → Reset Password to Default.";
 const NO_STORE_HEADERS = { "Cache-Control": "no-store" };
 // Migrated single-tenant installs only ever have one user, "admin" — accepting
 // no identifier keeps old dashboard clients (pre-workspace UI) working as-is.

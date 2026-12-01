@@ -76,7 +76,7 @@ function InviteContent() {
             <span className="material-symbols-outlined text-[30px]">group_add</span>
           </div>
           <h1 className="text-2xl font-bold text-text-main">Join a workspace</h1>
-          <p className="mt-2 text-sm text-text-muted">Continue to collaborate in 9Router.</p>
+          <p className="mt-2 text-sm text-text-muted">Continue to collaborate in AI-Center | Madison Technologies.</p>
         </div>
 
         <Card>

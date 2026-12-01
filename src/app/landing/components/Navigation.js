@@ -12,14 +12,14 @@ export default function Navigation() {
         {/* Logo */}
         <button
           type="button"
-          className="flex items-center gap-3 cursor-pointer bg-transparent border-none p-0"
+          className="flex min-w-0 items-center gap-3 cursor-pointer bg-transparent border-none p-0"
           onClick={() => router.push("/")}
           aria-label="Navigate to home"
         >
-          <div className="size-8 rounded bg-linear-to-br from-[#f97815] to-orange-700 flex items-center justify-center text-white">
+          <div className="size-8 shrink-0 rounded bg-linear-to-br from-[#f97815] to-orange-700 flex items-center justify-center text-white">
             <span className="material-symbols-outlined text-[20px]">hub</span>
           </div>
-          <h2 className="text-white text-xl font-bold tracking-tight">9Router</h2>
+          <h2 className="max-w-[14rem] text-left text-sm font-bold leading-snug tracking-tight text-white lg:max-w-none">AI-Center | Madison Technologies</h2>
         </button>
 
         {/* Desktop menu */}
