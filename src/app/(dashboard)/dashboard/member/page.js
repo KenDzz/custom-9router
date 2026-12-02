@@ -257,7 +257,7 @@ export default function MemberDashboardPage() {
               size="sm"
               variant="secondary"
               icon="restart_alt"
-              disabled={unlimited || !token?.resetGiftsAvailable || !token?.usedTokens}
+              disabled={!token?.hasDailyLimit || !token?.resetGiftsAvailable || !token?.usedTokens}
               onClick={() => setResetConfirmOpen(true)}
             >
               Use reset pass
